@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "rates": {
     "_note": "Read from the HKMA API on 2026-11-11; used only if the API fails before any snapshot exists.",
     "hibor_1m": 3.13214,
@@ -11,15 +11,15 @@
   "bank_primes": {
     "HSBC": {
       "prime": 5.0,
-      "date": "2026-11-29"
+      "date": "2026-11-30"
     },
     "BOCHK": {
       "prime": 5.0,
-      "date": "2026-11-29"
+      "date": "2026-11-30"
     },
     "Hang Seng": {
       "prime": 5.0,
-      "date": "2026-11-29"
+      "date": "2026-11-30"
     }
   },
   "estates": [
@@ -51,7 +51,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/太古城",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "1",
         "districtId": "3",
@@ -70,7 +70,7 @@
       "district_zh": "東區",
       "district_en": "Eastern",
       "price_per_ft": 15194.0,
-      "rent_per_ft": 46.0,
+      "rent_per_ft": 45.5,
       "transactions": null,
       "for_sale": 92,
       "for_rent": 26,
@@ -88,7 +88,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/康怡花園",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "1",
         "districtId": "3",
@@ -125,7 +125,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/杏花邨",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "1",
         "districtId": "1",
@@ -143,7 +143,7 @@
       "region_en": "Hong Kong Island",
       "district_zh": "南區",
       "district_en": "Southern",
-      "price_per_ft": 15038.5,
+      "price_per_ft": 15156.5,
       "rent_per_ft": 42.5,
       "transactions": null,
       "for_sale": 137,
@@ -162,7 +162,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/海怡半島",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "1",
         "districtId": "13",
@@ -180,7 +180,7 @@
       "region_en": "Hong Kong Island",
       "district_zh": "東區",
       "district_en": "Eastern",
-      "price_per_ft": 17297.5,
+      "price_per_ft": 17285.5,
       "rent_per_ft": 47.0,
       "transactions": null,
       "for_sale": 56,
@@ -199,7 +199,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/藍灣半島",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "1",
         "districtId": "1",
@@ -217,8 +217,8 @@
       "region_en": "Kowloon",
       "district_zh": "深水埗",
       "district_en": "Sham Shui Po",
-      "price_per_ft": 12028.0,
-      "rent_per_ft": 39.5,
+      "price_per_ft": 11978.0,
+      "rent_per_ft": 40.0,
       "transactions": null,
       "for_sale": 213,
       "for_rent": 38,
@@ -240,7 +240,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/美孚新邨",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "2",
         "districtId": "30",
@@ -258,7 +258,7 @@
       "region_en": "Kowloon",
       "district_zh": "九龍城",
       "district_en": "Kowloon City",
-      "price_per_ft": 15555.0,
+      "price_per_ft": 15740.0,
       "rent_per_ft": 48.0,
       "transactions": null,
       "for_sale": 79,
@@ -281,7 +281,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/黃埔花園",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "2",
         "districtId": "22",
@@ -318,7 +318,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/麗港城",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "2",
         "districtId": "15",
@@ -355,7 +355,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/匯景花園",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "2",
         "districtId": "46",
@@ -373,7 +373,7 @@
       "region_en": "Kowloon",
       "district_zh": "觀塘",
       "district_en": "Kwun Tong",
-      "price_per_ft": 13866.0,
+      "price_per_ft": 13803.5,
       "rent_per_ft": 44.0,
       "transactions": null,
       "for_sale": 67,
@@ -388,7 +388,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/淘大花園",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "2",
         "districtId": "17",
@@ -425,7 +425,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/德福花園",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "2",
         "districtId": "18",
@@ -443,7 +443,7 @@
       "region_en": "Kowloon",
       "district_zh": "油尖旺",
       "district_en": "Yau Tsim Mong",
-      "price_per_ft": 22668.5,
+      "price_per_ft": 22930.5,
       "rent_per_ft": 57.0,
       "transactions": null,
       "for_sale": 28,
@@ -462,7 +462,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/柏景灣",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "2",
         "districtId": "26",
@@ -503,7 +503,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/擎天半島",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "2",
         "districtId": "29",
@@ -522,7 +522,7 @@
       "district_zh": "西貢",
       "district_en": "Sai Kung",
       "price_per_ft": 15401.5,
-      "rent_per_ft": 46.0,
+      "rent_per_ft": 46.5,
       "transactions": null,
       "for_sale": 237,
       "for_rent": 252,
@@ -540,7 +540,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/新都城",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "3",
         "districtId": "34",
@@ -558,8 +558,8 @@
       "region_en": "New Territories",
       "district_zh": "西貢",
       "district_en": "Sai Kung",
-      "price_per_ft": 16489.5,
-      "rent_per_ft": 47.0,
+      "price_per_ft": 16477.0,
+      "rent_per_ft": 47.5,
       "transactions": null,
       "for_sale": 169,
       "for_rent": 164,
@@ -577,7 +577,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/將軍澳中心",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "3",
         "districtId": "34",
@@ -595,7 +595,7 @@
       "region_en": "New Territories",
       "district_zh": "西貢",
       "district_en": "Sai Kung",
-      "price_per_ft": 17021.0,
+      "price_per_ft": 17151.0,
       "rent_per_ft": 45.0,
       "transactions": null,
       "for_sale": 184,
@@ -618,7 +618,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/維景灣畔",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "3",
         "districtId": "34",
@@ -636,8 +636,8 @@
       "region_en": "New Territories",
       "district_zh": "西貢",
       "district_en": "Sai Kung",
-      "price_per_ft": 15503.0,
-      "rent_per_ft": 40.0,
+      "price_per_ft": 15314.0,
+      "rent_per_ft": 40.5,
       "transactions": null,
       "for_sale": 1746,
       "for_rent": 1197,
@@ -667,7 +667,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/日出康城",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "3",
         "districtId": "34",
@@ -685,7 +685,7 @@
       "region_en": "New Territories",
       "district_zh": "沙田",
       "district_en": "Sha Tin",
-      "price_per_ft": 14739.5,
+      "price_per_ft": 14615.0,
       "rent_per_ft": 48.0,
       "transactions": null,
       "for_sale": 203,
@@ -704,7 +704,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/沙田第一城",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "3",
         "districtId": "38",
@@ -741,7 +741,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/新港城",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "3",
         "districtId": "33",
@@ -778,7 +778,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/翠擁華庭",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "3",
         "districtId": "33",
@@ -819,7 +819,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/大埔中心",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "3",
         "districtId": "37",
@@ -837,8 +837,8 @@
       "region_en": "New Territories",
       "district_zh": "荃灣",
       "district_en": "Tsuen Wan",
-      "price_per_ft": 10690.5,
-      "rent_per_ft": 36.5,
+      "price_per_ft": 10689.0,
+      "rent_per_ft": 36.0,
       "transactions": null,
       "for_sale": 106,
       "for_rent": 33,
@@ -860,7 +860,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/荃灣中心",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "3",
         "districtId": "39",
@@ -878,7 +878,7 @@
       "region_en": "New Territories",
       "district_zh": "荃灣",
       "district_en": "Tsuen Wan",
-      "price_per_ft": 14126.5,
+      "price_per_ft": 14419.0,
       "rent_per_ft": 39.0,
       "transactions": null,
       "for_sale": 60,
@@ -897,7 +897,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/愉景新城",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "3",
         "districtId": "39",
@@ -934,7 +934,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/盈翠半島",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "3",
         "districtId": "40",
@@ -971,7 +971,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/灝景灣",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "3",
         "districtId": "40",
@@ -989,7 +989,7 @@
       "region_en": "New Territories",
       "district_zh": "元朗",
       "district_en": "Yuen Long",
-      "price_per_ft": 8926.5,
+      "price_per_ft": 9074.5,
       "rent_per_ft": 26.0,
       "transactions": null,
       "for_sale": 435,
@@ -1008,7 +1008,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/嘉湖山莊",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "3",
         "districtId": "42",
@@ -1026,7 +1026,7 @@
       "region_en": "New Territories",
       "district_zh": "離島",
       "district_en": "Islands",
-      "price_per_ft": 10706.5,
+      "price_per_ft": 10719.5,
       "rent_per_ft": 31.0,
       "transactions": null,
       "for_sale": 185,
@@ -1045,7 +1045,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/映灣園",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "3",
         "districtId": "44",
@@ -1064,7 +1064,7 @@
       "district_zh": "屯門",
       "district_en": "Tuen Mun",
       "price_per_ft": 11107.0,
-      "rent_per_ft": 37.0,
+      "rent_per_ft": 36.5,
       "transactions": null,
       "for_sale": 61,
       "for_rent": 47,
@@ -1082,7 +1082,7 @@
       },
       "source": "https://hk.centanet.com/findproperty/list/buy/屯門市廣場",
       "price_source": "centaline",
-      "scraped": "2026-11-29",
+      "scraped": "2026-11-30",
       "hsbc": {
         "zoneId": "3",
         "districtId": "43",
@@ -1478,7 +1478,7 @@
         "6": 2.2
       },
       "url": "https://www.hsbc.com.hk/accounts/offers/deposits/",
-      "date": "2026-11-29"
+      "date": "2026-11-30"
     },
     "BOCHK": {
       "rates": {
@@ -1486,7 +1486,7 @@
         "6": 2.4
       },
       "url": "https://www.bochk.com/en/deposits/promotion/timedeposits.html",
-      "date": "2026-11-29"
+      "date": "2026-11-30"
     },
     "Standard Chartered": {
       "rates": {
@@ -1495,7 +1495,7 @@
         "12": 3.1
       },
       "url": "https://www.sc.com/hk/deposits/online-time-deposit/",
-      "date": "2026-11-29"
+      "date": "2026-11-30"
     },
     "Mox": {
       "rates": {
@@ -1506,23 +1506,23 @@
         "24": 2.8
       },
       "url": "https://mox.com/promotions/time-deposit/",
-      "date": "2026-11-29"
+      "date": "2026-11-30"
     },
     "eleBank": {
       "rates": {
         "1": 0.5,
         "2": 2.05,
-        "3": 2.8,
-        "4": 2.9,
-        "6": 3.1,
-        "9": 3.1,
-        "12": 3.45,
+        "3": 2.9,
+        "4": 2.95,
+        "6": 3.2,
+        "9": 3.3,
+        "12": 3.5,
         "18": 3.5,
-        "24": 3.55,
+        "24": 3.6,
         "36": 3.55
       },
       "url": "https://www.elebank.com/",
-      "date": "2026-11-29"
+      "date": "2026-11-30"
     }
   },
   "deposit_ranking": {
@@ -1533,14 +1533,14 @@
         "url": "https://www.hsbc.com.hk/accounts/offers/deposits/"
       },
       {
+        "bank": "eleBank",
+        "rate": 2.9,
+        "url": "https://www.elebank.com/"
+      },
+      {
         "bank": "Mox",
         "rate": 2.8,
         "url": "https://mox.com/promotions/time-deposit/"
-      },
-      {
-        "bank": "eleBank",
-        "rate": 2.8,
-        "url": "https://www.elebank.com/"
       },
       {
         "bank": "BOCHK",
@@ -1556,7 +1556,7 @@
     "6": [
       {
         "bank": "eleBank",
-        "rate": 3.1,
+        "rate": 3.2,
         "url": "https://www.elebank.com/"
       },
       {
@@ -1583,7 +1583,7 @@
     "12": [
       {
         "bank": "eleBank",
-        "rate": 3.45,
+        "rate": 3.5,
         "url": "https://www.elebank.com/"
       },
       {
@@ -1599,7 +1599,7 @@
     ]
   },
   "investment_return": {
-    "value": 3.45,
+    "value": 3.5,
     "bank": "eleBank",
     "months": "12",
     "provisional": false
