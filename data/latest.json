@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "rates": {
     "_note": "Read from the HKMA API on 2026-11-11; used only if the API fails before any snapshot exists.",
-    "hibor_1m": 3.56595,
-    "hibor_date": "2026-12-08",
+    "hibor_1m": 3.59571,
+    "hibor_date": "2026-12-09",
     "prime": 5,
     "prime_since": "2025-10-31",
     "stale": false
@@ -11,15 +11,15 @@
   "bank_primes": {
     "HSBC": {
       "prime": 5.0,
-      "date": "2026-12-08"
+      "date": "2026-12-09"
     },
     "BOCHK": {
       "prime": 5.0,
-      "date": "2026-12-08"
+      "date": "2026-12-09"
     },
     "Hang Seng": {
       "prime": 5.0,
-      "date": "2026-12-08"
+      "date": "2026-12-09"
     }
   },
   "estates": [
@@ -32,9 +32,9 @@
       "region_en": "Hong Kong Island",
       "district_zh": "東區",
       "district_en": "Eastern",
-      "price_per_ft": 17332,
-      "rent_per_ft": 49.08,
-      "transactions": 14,
+      "price_per_ft": 18464.0,
+      "rent_per_ft": 50.0,
+      "transactions": null,
       "for_sale": 314,
       "for_rent": 136,
       "min_area": null,
@@ -49,15 +49,16 @@
           "rent_per_ft": 46.6325
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/港島-太古-太古城-E00024",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/太古城",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "1",
         "districtId": "3",
         "estateId": "210",
         "name": "太古城"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00025",
@@ -68,9 +69,9 @@
       "region_en": "Hong Kong Island",
       "district_zh": "東區",
       "district_en": "Eastern",
-      "price_per_ft": 14583,
-      "rent_per_ft": 44,
-      "transactions": 9,
+      "price_per_ft": 15194.0,
+      "rent_per_ft": 44.0,
+      "transactions": null,
       "for_sale": 96,
       "for_rent": 22,
       "min_area": null,
@@ -85,15 +86,16 @@
           "rent_per_ft": 40.2785
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/港島-鰂魚涌-康怡花園-E00025",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/康怡花園",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "1",
         "districtId": "3",
         "estateId": "300",
         "name": "康怡花園"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00023",
@@ -104,9 +106,9 @@
       "region_en": "Hong Kong Island",
       "district_zh": "東區",
       "district_en": "Eastern",
-      "price_per_ft": 14242,
-      "rent_per_ft": 41.57,
-      "transactions": 7,
+      "price_per_ft": 14618.0,
+      "rent_per_ft": 44.0,
+      "transactions": null,
       "for_sale": 75,
       "for_rent": 17,
       "min_area": null,
@@ -121,15 +123,16 @@
           "rent_per_ft": 41.6642
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/港島-杏花邨-杏花邨-E00023",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/杏花邨",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "1",
         "districtId": "1",
         "estateId": "1918",
         "name": "杏花邨"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00021",
@@ -140,9 +143,9 @@
       "region_en": "Hong Kong Island",
       "district_zh": "南區",
       "district_en": "Southern",
-      "price_per_ft": 15100,
-      "rent_per_ft": 43,
-      "transactions": 11,
+      "price_per_ft": 15156.5,
+      "rent_per_ft": 43.0,
+      "transactions": null,
       "for_sale": 140,
       "for_rent": 30,
       "min_area": null,
@@ -157,15 +160,16 @@
           "rent_per_ft": 42.702400000000004
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/港島-鴨脷洲-海怡半島-E00021",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/海怡半島",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "1",
         "districtId": "13",
         "estateId": "229",
         "name": "海怡半島"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E12477",
@@ -176,9 +180,9 @@
       "region_en": "Hong Kong Island",
       "district_zh": "東區",
       "district_en": "Eastern",
-      "price_per_ft": 16575,
-      "rent_per_ft": 40.51,
-      "transactions": 7,
+      "price_per_ft": 17606.5,
+      "rent_per_ft": 47.0,
+      "transactions": null,
       "for_sale": 55,
       "for_rent": 13,
       "min_area": null,
@@ -193,15 +197,16 @@
           "rent_per_ft": 42.5659
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/港島-小西灣-藍灣半島-E12477",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/藍灣半島",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "1",
         "districtId": "1",
         "estateId": "2037",
         "name": "藍灣半島"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00061",
@@ -212,9 +217,9 @@
       "region_en": "Kowloon",
       "district_zh": "深水埗",
       "district_en": "Sham Shui Po",
-      "price_per_ft": 11294,
-      "rent_per_ft": 37.47,
-      "transactions": 21,
+      "price_per_ft": 11408.0,
+      "rent_per_ft": 38.5,
+      "transactions": null,
       "for_sale": 206,
       "for_rent": 35,
       "min_area": null,
@@ -237,15 +242,16 @@
           "rent_per_ft": 37.4726
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/九龍-美孚站-美孚新邨-E00061",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/美孚新邨",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "2",
         "districtId": "30",
         "estateId": "684",
         "name": "美孚新邨"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00037",
@@ -256,9 +262,9 @@
       "region_en": "Kowloon",
       "district_zh": "九龍城",
       "district_en": "Kowloon City",
-      "price_per_ft": 14599,
-      "rent_per_ft": 46,
-      "transactions": 11,
+      "price_per_ft": 15557.5,
+      "rent_per_ft": 47.0,
+      "transactions": null,
       "for_sale": 79,
       "for_rent": 6,
       "min_area": null,
@@ -277,15 +283,16 @@
           "rent_per_ft": 39.2008
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/九龍-黃埔-黃埔花園-E00037",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/黃埔花園",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "2",
         "districtId": "22",
         "estateId": "239",
         "name": "黃埔花園"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00053",
@@ -296,9 +303,9 @@
       "region_en": "Kowloon",
       "district_zh": "觀塘",
       "district_en": "Kwun Tong",
-      "price_per_ft": 12182,
-      "rent_per_ft": 35.36,
-      "transactions": 12,
+      "price_per_ft": 12842.5,
+      "rent_per_ft": 37.0,
+      "transactions": null,
       "for_sale": 96,
       "for_rent": 25,
       "min_area": null,
@@ -313,15 +320,16 @@
           "rent_per_ft": 35.243900000000004
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/九龍-藍田-麗港城-E00053",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/麗港城",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "2",
         "districtId": "15",
         "estateId": "238",
         "name": "麗港城"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00054",
@@ -332,9 +340,9 @@
       "region_en": "Kowloon",
       "district_zh": "觀塘",
       "district_en": "Kwun Tong",
-      "price_per_ft": 13445,
-      "rent_per_ft": 40,
-      "transactions": 2,
+      "price_per_ft": 14397.5,
+      "rent_per_ft": 39.5,
+      "transactions": null,
       "for_sale": 30,
       "for_rent": 10,
       "min_area": null,
@@ -349,15 +357,16 @@
           "rent_per_ft": 36.917300000000004
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/九龍-藍田-匯景花園-E00054",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/匯景花園",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "2",
         "districtId": "46",
         "estateId": "477",
         "name": "匯景花園"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00055",
@@ -368,9 +377,9 @@
       "region_en": "Kowloon",
       "district_zh": "觀塘",
       "district_en": "Kwun Tong",
-      "price_per_ft": 12764,
-      "rent_per_ft": 43.85,
-      "transactions": 11,
+      "price_per_ft": 14102.0,
+      "rent_per_ft": 44.0,
+      "transactions": null,
       "for_sale": 69,
       "for_rent": 22,
       "min_area": null,
@@ -381,15 +390,16 @@
           "rent_per_ft": 43.577200000000005
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/九龍-九龍灣-淘大花園-E00055",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/淘大花園",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "2",
         "districtId": "17",
         "estateId": "263",
         "name": "淘大花園"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00056",
@@ -400,9 +410,9 @@
       "region_en": "Kowloon",
       "district_zh": "觀塘",
       "district_en": "Kwun Tong",
-      "price_per_ft": 11234,
-      "rent_per_ft": 36.08,
-      "transactions": 7,
+      "price_per_ft": 11873.0,
+      "rent_per_ft": 38.0,
+      "transactions": null,
       "for_sale": 59,
       "for_rent": 24,
       "min_area": null,
@@ -417,15 +427,16 @@
           "rent_per_ft": 35.4758
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/九龍-九龍灣-德福花園-E00056",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/德福花園",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "2",
         "districtId": "18",
         "estateId": "234",
         "name": "德福花園"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E12424",
@@ -436,9 +447,9 @@
       "region_en": "Kowloon",
       "district_zh": "油尖旺",
       "district_en": "Yau Tsim Mong",
-      "price_per_ft": 21673,
-      "rent_per_ft": 54.72,
-      "transactions": 4,
+      "price_per_ft": 23107.0,
+      "rent_per_ft": 57.0,
+      "transactions": null,
       "for_sale": 25,
       "for_rent": 6,
       "min_area": null,
@@ -453,15 +464,16 @@
           "rent_per_ft": 49.5283
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/九龍-奧運站-柏景灣-E12424",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/柏景灣",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "2",
         "districtId": "26",
         "estateId": "2055",
         "name": "柏景灣"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E12827",
@@ -472,9 +484,9 @@
       "region_en": "Kowloon",
       "district_zh": "油尖旺",
       "district_en": "Yau Tsim Mong",
-      "price_per_ft": 25840,
-      "rent_per_ft": 62,
-      "transactions": 4,
+      "price_per_ft": 30158.5,
+      "rent_per_ft": 62.0,
+      "transactions": null,
       "for_sale": 57,
       "for_rent": 17,
       "min_area": 620,
@@ -493,15 +505,16 @@
           "rent_per_ft": 53.1008
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/九龍-九龍站-擎天半島-E12827",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/擎天半島",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "2",
         "districtId": "29",
         "estateId": "2373",
         "name": "擎天半島"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00142",
@@ -512,9 +525,9 @@
       "region_en": "New Territories",
       "district_zh": "西貢",
       "district_en": "Sai Kung",
-      "price_per_ft": 14821,
-      "rent_per_ft": 44.16,
-      "transactions": 11,
+      "price_per_ft": 15681.5,
+      "rent_per_ft": 45.5,
+      "transactions": null,
       "for_sale": 244,
       "for_rent": 254,
       "min_area": null,
@@ -529,15 +542,16 @@
           "rent_per_ft": 31.935000000000002
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/九龍-寶琳-新都城-E00142",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/新都城",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "3",
         "districtId": "34",
         "estateId": "352",
         "name": "新都城"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E12822",
@@ -548,9 +562,9 @@
       "region_en": "New Territories",
       "district_zh": "西貢",
       "district_en": "Sai Kung",
-      "price_per_ft": 15118,
-      "rent_per_ft": 42.76,
-      "transactions": 1,
+      "price_per_ft": 16651.0,
+      "rent_per_ft": 47.0,
+      "transactions": null,
       "for_sale": 169,
       "for_rent": 168,
       "min_area": 384,
@@ -565,15 +579,16 @@
           "rent_per_ft": 40.8083
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/九龍-將軍澳市中心-將軍澳中心-E12822",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/將軍澳中心",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "3",
         "districtId": "34",
         "estateId": "2400",
         "name": "將軍澳中心"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E12480",
@@ -584,9 +599,9 @@
       "region_en": "New Territories",
       "district_zh": "西貢",
       "district_en": "Sai Kung",
-      "price_per_ft": 16828,
-      "rent_per_ft": 44.91,
-      "transactions": 6,
+      "price_per_ft": 16989.0,
+      "rent_per_ft": 45.0,
+      "transactions": null,
       "for_sale": 183,
       "for_rent": 126,
       "min_area": null,
@@ -605,15 +620,16 @@
           "rent_per_ft": 44.891600000000004
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/九龍-調景嶺-維景灣畔-E12480",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/維景灣畔",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "3",
         "districtId": "34",
         "estateId": "1719",
         "name": "維景灣畔"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E000004419",
@@ -624,9 +640,9 @@
       "region_en": "New Territories",
       "district_zh": "西貢",
       "district_en": "Sai Kung",
-      "price_per_ft": 13025,
-      "rent_per_ft": 39.89,
-      "transactions": 56,
+      "price_per_ft": 15632.0,
+      "rent_per_ft": 41.5,
+      "transactions": null,
       "for_sale": 1754,
       "for_rent": 1204,
       "min_area": null,
@@ -653,15 +669,16 @@
           "rent_per_ft": 39.8757
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/九龍-康城-日出康城-E000004419",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/日出康城",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "3",
         "districtId": "34",
         "estateId": "2646",
         "name": "日出康城"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00012",
@@ -672,9 +689,9 @@
       "region_en": "New Territories",
       "district_zh": "沙田",
       "district_en": "Sha Tin",
-      "price_per_ft": 13529,
-      "rent_per_ft": 47.26,
-      "transactions": 17,
+      "price_per_ft": 14676.0,
+      "rent_per_ft": 48.5,
+      "transactions": null,
       "for_sale": 205,
       "for_rent": 116,
       "min_area": 284,
@@ -689,15 +706,16 @@
           "rent_per_ft": 44.983900000000006
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/新界-第一城-石門-沙田第一城-E00012",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/沙田第一城",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "3",
         "districtId": "38",
         "estateId": "2388",
         "name": "沙田第一城"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00007",
@@ -708,9 +726,9 @@
       "region_en": "New Territories",
       "district_zh": "沙田",
       "district_en": "Sha Tin",
-      "price_per_ft": 14311,
-      "rent_per_ft": 44.94,
-      "transactions": 6,
+      "price_per_ft": 15971.0,
+      "rent_per_ft": 45.0,
+      "transactions": null,
       "for_sale": 113,
       "for_rent": 101,
       "min_area": null,
@@ -725,15 +743,16 @@
           "rent_per_ft": 39.5392
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/新界-馬鞍山-新港城-E00007",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/新港城",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "3",
         "districtId": "33",
         "estateId": "262",
         "name": "新港城"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E12139",
@@ -744,9 +763,9 @@
       "region_en": "New Territories",
       "district_zh": "沙田",
       "district_en": "Sha Tin",
-      "price_per_ft": 11054,
-      "rent_per_ft": 35,
-      "transactions": 2,
+      "price_per_ft": 12511.5,
+      "rent_per_ft": 38.5,
+      "transactions": null,
       "for_sale": 50,
       "for_rent": 19,
       "min_area": null,
@@ -761,15 +780,16 @@
           "rent_per_ft": 35.947700000000005
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/新界-馬鞍山-翠擁華庭-E12139",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/翠擁華庭",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "3",
         "districtId": "33",
         "estateId": "681",
         "name": "翠擁華庭"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00072",
@@ -780,9 +800,9 @@
       "region_en": "New Territories",
       "district_zh": "大埔",
       "district_en": "Tai Po",
-      "price_per_ft": 11840,
-      "rent_per_ft": 44,
-      "transactions": 3,
+      "price_per_ft": 13374.0,
+      "rent_per_ft": 43.0,
+      "transactions": null,
       "for_sale": 37,
       "for_rent": 23,
       "min_area": null,
@@ -801,15 +821,16 @@
           "rent_per_ft": 41.3534
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/新界-大埔市中心-大埔中心-E00072",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/大埔中心",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "3",
         "districtId": "37",
         "estateId": "682",
         "name": "大埔中心"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00039",
@@ -820,9 +841,9 @@
       "region_en": "New Territories",
       "district_zh": "荃灣",
       "district_en": "Tsuen Wan",
-      "price_per_ft": 9075,
-      "rent_per_ft": 36,
-      "transactions": 9,
+      "price_per_ft": 10689.0,
+      "rent_per_ft": 35.5,
+      "transactions": null,
       "for_sale": 112,
       "for_rent": 38,
       "min_area": null,
@@ -841,15 +862,16 @@
           "rent_per_ft": 30.0971
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/新界-荃灣市中心-荃灣中心-E00039",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/荃灣中心",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "3",
         "districtId": "39",
         "estateId": "216",
         "name": "荃灣中心"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00722",
@@ -860,9 +882,9 @@
       "region_en": "New Territories",
       "district_zh": "荃灣",
       "district_en": "Tsuen Wan",
-      "price_per_ft": 12479,
-      "rent_per_ft": 35.88,
-      "transactions": 4,
+      "price_per_ft": 14257.5,
+      "rent_per_ft": 38.0,
+      "transactions": null,
       "for_sale": 58,
       "for_rent": 15,
       "min_area": null,
@@ -877,15 +899,16 @@
           "rent_per_ft": 36.4606
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/新界-荃灣市中心-愉景新城-E00722",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/愉景新城",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "3",
         "districtId": "39",
         "estateId": "254",
         "name": "愉景新城"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E11803",
@@ -896,9 +919,9 @@
       "region_en": "New Territories",
       "district_zh": "葵青",
       "district_en": "Kwai Tsing",
-      "price_per_ft": 18266,
-      "rent_per_ft": 44.94,
-      "transactions": 6,
+      "price_per_ft": 17927.5,
+      "rent_per_ft": 46.0,
+      "transactions": null,
       "for_sale": 73,
       "for_rent": 42,
       "min_area": null,
@@ -913,15 +936,16 @@
           "rent_per_ft": 45.1571
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/新界-青衣-盈翠半島-E11803",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/盈翠半島",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "3",
         "districtId": "40",
         "estateId": "240",
         "name": "盈翠半島"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E11414",
@@ -932,9 +956,9 @@
       "region_en": "New Territories",
       "district_zh": "葵青",
       "district_en": "Kwai Tsing",
-      "price_per_ft": 14247,
-      "rent_per_ft": 44,
-      "transactions": 3,
+      "price_per_ft": 16685.0,
+      "rent_per_ft": 45.0,
+      "transactions": null,
       "for_sale": 55,
       "for_rent": 20,
       "min_area": null,
@@ -949,15 +973,16 @@
           "rent_per_ft": 41.321600000000004
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/新界-青衣-灝景灣-E11414",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/灝景灣",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "3",
         "districtId": "40",
         "estateId": "501",
         "name": "灝景灣"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00041",
@@ -968,9 +993,9 @@
       "region_en": "New Territories",
       "district_zh": "元朗",
       "district_en": "Yuen Long",
-      "price_per_ft": 8566,
-      "rent_per_ft": 26,
-      "transactions": 37,
+      "price_per_ft": 8849.0,
+      "rent_per_ft": 26.0,
+      "transactions": null,
       "for_sale": 469,
       "for_rent": 186,
       "min_area": null,
@@ -985,15 +1010,16 @@
           "rent_per_ft": 24.9401
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/新界-天水圍-嘉湖山莊-E00041",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/嘉湖山莊",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "3",
         "districtId": "42",
         "estateId": "202",
         "name": "嘉湖山莊"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E000000070",
@@ -1004,9 +1030,9 @@
       "region_en": "New Territories",
       "district_zh": "離島",
       "district_en": "Islands",
-      "price_per_ft": 10131,
-      "rent_per_ft": 31.11,
-      "transactions": 9,
+      "price_per_ft": 10726.0,
+      "rent_per_ft": 31.0,
+      "transactions": null,
       "for_sale": 182,
       "for_rent": 72,
       "min_area": null,
@@ -1021,15 +1047,16 @@
           "rent_per_ft": 28.0391
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/新界-東涌-映灣園-E000000070",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/映灣園",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "3",
         "districtId": "44",
         "estateId": "2488",
         "name": "映灣園"
-      }
+      },
+      "listings": 24
     },
     {
       "id": "E00091",
@@ -1040,9 +1067,9 @@
       "region_en": "New Territories",
       "district_zh": "屯門",
       "district_en": "Tuen Mun",
-      "price_per_ft": 12044,
-      "rent_per_ft": 31.46,
-      "transactions": 2,
+      "price_per_ft": 11142.0,
+      "rent_per_ft": 36.0,
+      "transactions": null,
       "for_sale": 60,
       "for_rent": 49,
       "min_area": null,
@@ -1053,15 +1080,16 @@
           "rent_per_ft": 34.3451
         }
       },
-      "source": "https://www.midland.com.hk/zh-hk/estate/新界-屯門市中心-屯門市廣場-E00091",
-      "price_source": "midland",
-      "scraped": "2026-12-08",
+      "source": "https://hk.centanet.com/findproperty/list/buy/屯門市廣場",
+      "price_source": "centaline",
+      "scraped": "2026-12-09",
       "hsbc": {
         "zoneId": "3",
         "districtId": "43",
         "estateId": "424",
         "name": "屯門市廣場"
-      }
+      },
+      "listings": 24
     }
   ],
   "bank_plans": [
@@ -1450,7 +1478,7 @@
         "6": 2.2
       },
       "url": "https://www.hsbc.com.hk/accounts/offers/deposits/",
-      "date": "2026-12-08"
+      "date": "2026-12-09"
     },
     "BOCHK": {
       "rates": {
@@ -1458,7 +1486,7 @@
         "6": 2.4
       },
       "url": "https://www.bochk.com/en/deposits/promotion/timedeposits.html",
-      "date": "2026-12-08"
+      "date": "2026-12-09"
     },
     "Standard Chartered": {
       "rates": {
@@ -1467,7 +1495,7 @@
         "12": 3.1
       },
       "url": "https://www.sc.com/hk/deposits/online-time-deposit/",
-      "date": "2026-12-08"
+      "date": "2026-12-09"
     },
     "Mox": {
       "rates": {
@@ -1478,7 +1506,7 @@
         "24": 2.8
       },
       "url": "https://mox.com/promotions/time-deposit/",
-      "date": "2026-12-08"
+      "date": "2026-12-09"
     },
     "eleBank": {
       "rates": {
@@ -1494,7 +1522,7 @@
         "36": 3.55
       },
       "url": "https://www.elebank.com/",
-      "date": "2026-12-08"
+      "date": "2026-12-09"
     }
   },
   "deposit_ranking": {
