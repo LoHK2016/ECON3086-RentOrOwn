@@ -2,8 +2,8 @@
   "date": "2026-12-16",
   "rates": {
     "_note": "Read from the HKMA API on 2026-11-11; used only if the API fails before any snapshot exists.",
-    "hibor_1m": 3.74482,
-    "hibor_date": "2026-12-15",
+    "hibor_1m": 3.72964,
+    "hibor_date": "2026-12-16",
     "prime": 5,
     "prime_since": "2025-10-31",
     "stale": false
