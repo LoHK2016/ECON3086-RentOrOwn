@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "rates": {
     "_note": "Read from the HKMA API on 2026-11-11; used only if the API fails before any snapshot exists.",
     "hibor_1m": 4.05625,
@@ -11,15 +11,15 @@
   "bank_primes": {
     "HSBC": {
       "prime": 5.125,
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "BOCHK": {
       "prime": 5.125,
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "Hang Seng": {
       "prime": 5.125,
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     }
   },
   "estates": [
@@ -1450,7 +1450,7 @@
         "6": 2.2
       },
       "url": "https://www.hsbc.com.hk/accounts/offers/deposits/",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "BOCHK": {
       "rates": {
@@ -1458,7 +1458,7 @@
         "6": 2.4
       },
       "url": "https://www.bochk.com/en/deposits/promotion/timedeposits.html",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "Standard Chartered": {
       "rates": {
@@ -1467,7 +1467,7 @@
         "12": 3.1
       },
       "url": "https://www.sc.com/hk/deposits/online-time-deposit/",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "Mox": {
       "rates": {
@@ -1478,7 +1478,7 @@
         "24": 2.8
       },
       "url": "https://mox.com/promotions/time-deposit/",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "eleBank": {
       "rates": {
@@ -1494,7 +1494,7 @@
         "36": 3.65
       },
       "url": "https://www.elebank.com/",
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     }
   },
   "deposit_ranking": {
