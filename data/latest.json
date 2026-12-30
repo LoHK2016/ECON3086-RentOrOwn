@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "rates": {
     "_note": "Read from the HKMA API on 2026-11-11; used only if the API fails before any snapshot exists.",
-    "hibor_1m": 4.03,
-    "hibor_date": "2026-12-28",
+    "hibor_1m": 3.97393,
+    "hibor_date": "2026-12-29",
     "prime": 5,
     "prime_since": "2025-10-31",
     "stale": false
@@ -11,15 +11,15 @@
   "bank_primes": {
     "HSBC": {
       "prime": 5.125,
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "BOCHK": {
       "prime": 5.125,
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "Hang Seng": {
       "prime": 5.125,
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     }
   },
   "estates": [
@@ -1446,11 +1446,11 @@
   "deposits": {
     "HSBC": {
       "rates": {
-        "3": 3.295,
+        "3": 3.3,
         "6": 2.2
       },
       "url": "https://www.hsbc.com.hk/accounts/offers/deposits/",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "BOCHK": {
       "rates": {
@@ -1458,7 +1458,7 @@
         "6": 2.4
       },
       "url": "https://www.bochk.com/en/deposits/promotion/timedeposits.html",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "Standard Chartered": {
       "rates": {
@@ -1467,7 +1467,7 @@
         "12": 3.1
       },
       "url": "https://www.sc.com/hk/deposits/online-time-deposit/",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "Mox": {
       "rates": {
@@ -1478,35 +1478,35 @@
         "24": 2.8
       },
       "url": "https://mox.com/promotions/time-deposit/",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     },
     "eleBank": {
       "rates": {
         "1": 0.5,
-        "2": 2.65,
-        "3": 3.1,
-        "4": 3.2,
-        "6": 3.3,
-        "9": 3.4,
+        "2": 2.55,
+        "3": 2.95,
+        "4": 3.1,
+        "6": 3.2,
+        "9": 3.3,
         "12": 3.5,
         "18": 3.55,
         "24": 3.6,
         "36": 3.65
       },
       "url": "https://www.elebank.com/",
-      "date": "2026-12-29"
+      "date": "2026-12-30"
     }
   },
   "deposit_ranking": {
     "3": [
       {
         "bank": "HSBC",
-        "rate": 3.295,
+        "rate": 3.3,
         "url": "https://www.hsbc.com.hk/accounts/offers/deposits/"
       },
       {
         "bank": "eleBank",
-        "rate": 3.1,
+        "rate": 2.95,
         "url": "https://www.elebank.com/"
       },
       {
@@ -1528,7 +1528,7 @@
     "6": [
       {
         "bank": "eleBank",
-        "rate": 3.3,
+        "rate": 3.2,
         "url": "https://www.elebank.com/"
       },
       {
